@@ -1,1 +1,1 @@
-Welcome to the cnpmjs.org wiki!
+[How to deploy `cnpmjs.org`](https://github.com/fengmk2/cnpmjs.org/wiki/Deploy)
