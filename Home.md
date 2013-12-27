@@ -1,1 +1,1 @@
-[How to deploy `cnpmjs.org`](https://github.com/fengmk2/cnpmjs.org/wiki/Deploy)
+[How to deploy cnpmjs.org](https://github.com/fengmk2/cnpmjs.org/wiki/Deploy)
