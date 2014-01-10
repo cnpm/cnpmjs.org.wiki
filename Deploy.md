@@ -1,12 +1,14 @@
-
 ## Dependencies
 * Node
 * Mysql
 * Redis
 * qiniu CDN (or other CDN)
 
-## Deploy
+## Deploy With NPM Module[recommend]
+* First you need create your own mysql database and tables. [Get all the sqls here](https://github.com/cnpm/cnpmjs.org/blob/master/docs/db.sql).  
+* Then you can see a complete example here [custom-cnpm-example](https://github.com/cnpm/custom-cnpm-example).
 
+## Deploy From Source Code[not recommend]
 ### Get the Code
 
 ```bash
