@@ -5,7 +5,8 @@
 * **uploadBuffer(fileBuffer, options, callback)**
 * **remove(key)**
 * **url(key)**[optional]
-* **download(key, savePath, callback)**[optional]
+* **download(key, savePath, options, callback)**[optional]
+* **downloadStream(key, writeStream, options, callback)**[optional]
 
 ## Support NFS Types
 1. Can custom the filename by key, and download by http request. see [qnfs](https://github.com/cnpm/cnpmjs.org/blob/master/common/qnfs.js).
