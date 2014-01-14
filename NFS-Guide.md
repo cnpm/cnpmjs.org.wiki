@@ -15,7 +15,7 @@ PS: cnpm will try to use `downloadStream()` first.
   * `upload` and `uploadBuffer` use `options.key` to custom the filename, then callback `{url: 'http://test.com/xxx.tgz'}`.
   * `url` use `key` to generate a download url.
 
-2. Random filename, and can **not** download by http request. see [tfs-cnpm](https://github.com/cnpm/tfs-cnpm/blob/master/lib/tfs.js).
+2. Random filename, and can **not** download by http request. see [tfs-cnpm](https://github.com/cnpm/tfs-cnpm/blob/master/lib/tfs.js) or [sfs-client](https://github.com/cnpm/sfs-client).
   * `upload` and `uploadBuffer` upload the file, and must callback `{key: 'xxx'}`, so cnpmjs.org can record the key, and use this key to download or remove.
   * Must implement `downloadStream` or `download` api to download the file by key.
 
