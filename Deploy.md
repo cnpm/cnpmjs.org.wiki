@@ -4,16 +4,16 @@
 * Redis
 * qiniu CDN (or other CDN)
 
-## Deploy With NPM Module[recommend]
+## Deploy With NPM Module [recommend]
 * First you need create your own mysql database and tables. [Get all the sqls here](https://github.com/cnpm/cnpmjs.org/blob/master/docs/db.sql).  
 * Then you can see a complete example here [custom-cnpm-example](https://github.com/cnpm/custom-cnpm-example).
 
-## Deploy From Source Code[not recommend]
+## Deploy From Source Code [not recommend]
 ### Get the Code
 
 ```bash
 # clone from github
-$ git clone git://github.com/fengmk2/cnpmjs.org.git $HOME/cnpmjs.org
+$ git clone git://github.com/cnpm/cnpmjs.org.git $HOME/cnpmjs.org
 $ cd $HOME/cnpmjs.org
 
 # create mysql tables
@@ -79,7 +79,7 @@ open http://localhost:7002
 
 ## Replace qiniu CDN with Your Own CDN System  
 
-See an example with tfs: [tfs-cnpm](https://github.com/dead-horse/tfs-cnpm)
+See an example with tfs: [tfs-cnpm](https://github.com/cnpm/tfs-cnpm)
 
 Use `tfs-cnpm`:
 * First install tfs-cnpm
