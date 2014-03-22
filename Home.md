@@ -1,2 +1,7 @@
 [How to deploy cnpmjs.org](https://github.com/fengmk2/cnpmjs.org/wiki/Deploy)  
 [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
+
+## Who's using cnpm
+
+* [meituan(美团)](https://github.com/meituan) for private npm
+* [alibaba(阿里巴巴)](https://github.com/alibaba) for private npm
