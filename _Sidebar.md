@@ -5,3 +5,4 @@
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
 * [cnpm cli](https://github.com/cnpm/cnpm)
 * [cnpmjs.org](http://cnpmjs.org)
+* [China npm mirror](http://r.cnpmjs.org)
