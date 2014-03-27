@@ -4,6 +4,7 @@
 * [How to Deploy](https://github.com/cnpm/cnpmjs.org/wiki/Deploy)
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
 * [cnpm cli](https://github.com/cnpm/cnpm)
+* [Build your own npm](https://github.com/cnpm/custom-cnpm-example)
 * [cnpmjs.org](http://cnpmjs.org)
 * [China npm mirror](http://r.cnpmjs.org)
 * [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
