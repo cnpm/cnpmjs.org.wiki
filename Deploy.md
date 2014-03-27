@@ -67,7 +67,7 @@ npm run start
 
 ```
 
-### Cehck
+### Check
 
 ```bash
 #open registry and web
