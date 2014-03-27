@@ -6,3 +6,4 @@
 * [cnpm cli](https://github.com/cnpm/cnpm)
 * [cnpmjs.org](http://cnpmjs.org)
 * [China npm mirror](http://r.cnpmjs.org)
+* [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
