@@ -50,7 +50,7 @@ $ vim config/config.js
     admins: {
       admin: 'admin@cnpmjs.org',
     },
-    syncModel: 'exist'
+    syncModel: 'exist'// 'none', 'all', 'exist'
   };  
 ```
 
