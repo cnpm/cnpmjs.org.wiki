@@ -6,5 +6,5 @@
 * [cnpm cli](https://github.com/cnpm/cnpm)
 * [Build your own npm](https://github.com/cnpm/custom-cnpm-example)
 * [cnpmjs.org](http://cnpmjs.org)
-* [China npm mirror](http://registry.npm.taobao.org)
+* [China npm mirror](https://registry.npm.taobao.org)
 * [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
