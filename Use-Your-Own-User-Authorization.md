@@ -30,7 +30,7 @@ cnpm user data structure is very simple, only required `login` and `email` field
 * `im_url`: Instant Messaging url, like WangWang, QQ, Weibo, Twitter, Facebook, GTalk
 * `site_admin`: admin of cnpm or not, default is `false`
 
-## User Service API
+## Default UserService API
 
 ```js
 function DefaultUserService() {}
@@ -68,4 +68,14 @@ proto.list = function* (logins) {};
  * @return {Array<User>}
  */
 proto.search = function* (query, options) {};
+```
+
+## Create your `UserService` and use it
+
+Your own `UserService` must impl `Default UserService API`: `get(login), auth(login, password), list(logins), search(query, options)`.
+
+Then put it to config overwrite the `DefaultUserService`:
+
+```js
+config.userService = yourUserService;
 ```
