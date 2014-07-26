@@ -29,3 +29,43 @@ cnpm user data structure is very simple, only required `login` and `email` field
 * `avatar_url`: avatar url, default is gavatar url base on `email`
 * `im_url`: Instant Messaging url, like WangWang, QQ, Weibo, Twitter, Facebook, GTalk
 * `site_admin`: admin of cnpm or not, default is `false`
+
+## User Service API
+
+```js
+function DefaultUserService() {}
+
+var proto = DefaultUserService.prototype;
+
+/**
+ * Auth user with login name and password
+ * @param  {String} login    login name
+ * @param  {String} password login password
+ * @return {User}
+ */
+proto.auth = function* (login, password) {};
+
+/**
+ * Get user by login name
+ * @param  {String} login  login name
+ * @return {User}
+ */
+proto.get = function* (login) {};
+
+/**
+ * List users
+ * @param  {Array<String>} logins  login names
+ * @return {Array<User>}
+ */
+proto.list = function* (logins) {};
+
+/**
+ * Search users
+ * @param  {String} query  query keyword
+ * @param  {Object} [options] optional query params
+ *  - {Number} limit match users count, default is `20`
+ *  - {Number} 
+ * @return {Array<User>}
+ */
+proto.search = function* (query, options) {};
+```
