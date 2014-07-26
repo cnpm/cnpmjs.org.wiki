@@ -1,4 +1,4 @@
-Every company has a private user authorization system inside. This document try to show out how to integrate custom user authorization service into cnpm.
+Every company has a private user authorization system inside. This document try to show you how to integrate custom user authorization service into cnpm.
 
 ## User Data Structure
 
