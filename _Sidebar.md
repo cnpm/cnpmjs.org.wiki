@@ -5,7 +5,7 @@
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
 * [cnpm cli](https://github.com/cnpm/cnpm)
 * [Build your own npm](https://github.com/cnpm/custom-cnpm-example)
-* [Custom User Authorization](https://github.com/cnpm/cnpmjs.org/wiki/User-Service)
+* [Use Your User Authorization](https://github.com/cnpm/cnpmjs.org/wiki/User-Service)
 * [cnpmjs.org](http://cnpmjs.org)
 * [China npm mirror](https://npm.taobao.org)
 * [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
