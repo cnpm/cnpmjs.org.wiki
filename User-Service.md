@@ -1,6 +1,6 @@
 Every company has a private user authorization system inside. This document try to show out how to integrate custom user authorization service into cnpm.
 
-## User data format
+## User Data Structure
 
 cnpm user data structure is very simple, only required `login` and `email` fields, others is optional.
 
