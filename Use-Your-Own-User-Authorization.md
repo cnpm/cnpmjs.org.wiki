@@ -72,7 +72,12 @@ proto.search = function* (query, options) {};
 
 ## Create your `UserService` and use it
 
-Your own `UserService` must impl `Default UserService API`: `get(login), auth(login, password), list(logins), search(query, options)`.
+Your own `UserService` must impl `Default UserService API`: 
+
+* `get(login)`
+* `auth(login, password)`
+* `list(logins)`
+* `search(query, options)`
 
 Then put it to config overwrite the `DefaultUserService`:
 
