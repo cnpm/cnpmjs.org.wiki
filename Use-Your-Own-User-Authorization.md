@@ -64,7 +64,6 @@ proto.list = function* (logins) {};
  * @param  {String} query  query keyword
  * @param  {Object} [options] optional query params
  *  - {Number} limit match users count, default is `20`
- *  - {Number} 
  * @return {Array<User>}
  */
 proto.search = function* (query, options) {};
