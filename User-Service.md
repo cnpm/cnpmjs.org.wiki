@@ -1,0 +1,31 @@
+Every company has a private user authorization system inside. This document try to show out how to integrate custom user authorization service into cnpm.
+
+## User data format
+
+cnpm user data structure is very simple, only required `login` and `email` fields, others is optional.
+
+```js
+{
+  "login": "fengmk2",
+  "email": "fengmk2@gmail.com",
+  "name": "Yuan Feng",
+  "html_url": "http://fengmk2.github.com",
+  "avatar_url": "https://avatars3.githubusercontent.com/u/156269?s=460",
+  "im_url": "",
+  "site_admin": false
+}
+```
+
+### Required fields
+
+* `login`: login name, only allow `a-zA-Z0-9` and `_-.` characters
+* `email`: email address, e.g.: work email inside the company
+
+
+### Optional fields
+
+* `name`: screen name show on the page, e.g.: full name or nick name
+* `html_url`: a url let other people know he/she more
+* `avatar_url`: avatar url, default is gavatar url base on `email`
+* `im_url`: Instant Messaging url, like WangWang, QQ, Weibo, Twitter, Facebook, GTalk
+* `site_admin`: admin of cnpm or not, default is `false`
