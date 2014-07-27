@@ -3,7 +3,7 @@
 * install packages
 * sync public packages from source npm registry
 
-## Normal users
+## Logined users
 
 * including anonymous user's permissions
 * publish and unpublish their own private packages
@@ -12,7 +12,7 @@
 
 ## Admin users
 
-* including normal user's permissions
+* including logined user's permissions
 * publish and unpublish anyone's packages, including public and private
 * add author to anyone's packages
 * rm author from anyone's packages
