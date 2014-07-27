@@ -6,3 +6,6 @@
 * [meituan(美团)](https://github.com/meituan) for private npm
 * [alibaba(阿里巴巴)](https://github.com/alibaba) for private npm
 * [中国地质大学开源镜像](http://mirrors.cug.edu.cn/) 主要面向教育网的 npm 镜像，支持 ipv6 
+
+
+** If you are using cnpm, please add into this list.**
