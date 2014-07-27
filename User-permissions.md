@@ -9,6 +9,8 @@
 * publish and unpublish their own private packages
 * add author to maintaining packages
 * rm author from maintaining packages
+* add tag to maintaining packages
+* rm tag from maintaining packages
 
 ## Admin users
 
