@@ -12,10 +12,18 @@
 * add tag to maintaining packages
 * rm tag from maintaining packages
 
+### Scope mode
+
+* only allowed to publish packages to scope mode
+
 ## Admin users
 
 * including logined user's permissions
-* ~~publish and unpublish anyone's packages, including public and private~~
+* ~~publish and~~ unpublish anyone's packages, including public and private
 * unpublish anyone's packages, including public and private
 * add author to anyone's packages
 * rm author from anyone's packages
+
+### Scope mode
+
+* allowed publish without scope
