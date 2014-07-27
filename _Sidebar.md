@@ -6,6 +6,7 @@
 * [cnpm cli](https://github.com/cnpm/cnpm)
 * [Build your own npm](https://github.com/cnpm/custom-cnpm-example)
 * [Use Your User Authorization](https://github.com/cnpm/cnpmjs.org/wiki/Use-Your-Own-User-Authorization)
+* [User Permissions](https://github.com/cnpm/cnpmjs.org/wiki/User-permissions)
 * [cnpmjs.org](http://cnpmjs.org)
 * [China npm mirror](https://npm.taobao.org)
 * [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
