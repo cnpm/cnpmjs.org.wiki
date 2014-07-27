@@ -12,7 +12,8 @@ cnpm user data structure is very simple, only required `login` and `email` field
   "html_url": "http://fengmk2.github.com",
   "avatar_url": "https://avatars3.githubusercontent.com/u/156269?s=460",
   "im_url": "",
-  "site_admin": false
+  "site_admin": false,
+  "scopes": ["@org1", "@org2"]
 }
 ```
 
@@ -21,7 +22,6 @@ cnpm user data structure is very simple, only required `login` and `email` field
 * `login`: login name, only allow `a-zA-Z0-9` and `_-.` characters
 * `email`: email address, e.g.: work email inside the company
 
-
 ### Optional fields
 
 * `name`: screen name show on the page, e.g.: full name or nick name
@@ -29,6 +29,7 @@ cnpm user data structure is very simple, only required `login` and `email` field
 * `avatar_url`: avatar url, default is gavatar url base on `email`
 * `im_url`: Instant Messaging url, like WangWang, QQ, Weibo, Twitter, Facebook, GTalk
 * `site_admin`: admin of cnpm or not, default is `false`
+* `scopes`: which scopes can publish into, default is global `config.scopes`
 
 ## Default UserService API
 
