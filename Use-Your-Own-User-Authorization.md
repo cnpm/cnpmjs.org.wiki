@@ -45,39 +45,13 @@ var proto = DefaultUserService.prototype;
  * @return {User}
  */
 proto.auth = function* (login, password) {};
-
-/**
- * Get user by login name
- * @param  {String} login  login name
- * @return {User}
- */
-proto.get = function* (login) {};
-
-/**
- * List users
- * @param  {Array<String>} logins  login names
- * @return {Array<User>}
- */
-proto.list = function* (logins) {};
-
-/**
- * Search users
- * @param  {String} query  query keyword
- * @param  {Object} [options] optional query params
- *  - {Number} limit match users count, default is `20`
- * @return {Array<User>}
- */
-proto.search = function* (query, options) {};
 ```
 
 ## Create your `UserService` and use it
 
 Your own `UserService` must impl `Default UserService API`: 
 
-* `get(login)`
 * `auth(login, password)`
-* `list(logins)`
-* `search(query, options)`
 
 Then put it to config overwrite the `DefaultUserService`:
 
