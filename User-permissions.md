@@ -14,7 +14,7 @@ Logined users can modified they are maintaining packages.
 
 ### Scope mode
 
-* only allowed to publish packages to scope mode
+* if `forcePublishWithScope` is set, only allowed to publish packages to scope mode
 
 ## Admin users
 
