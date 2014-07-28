@@ -21,8 +21,8 @@
 * including logined user's permissions
 * ~~publish and~~ unpublish anyone's packages, including public and private
 * unpublish anyone's packages, including public and private
-* add author to anyone's packages
-* rm author from anyone's packages
+* add / rm author to anyone's packages
+* add / rm tag to anyone's packages
 
 ### Scope mode
 
