@@ -5,12 +5,12 @@
 
 ## Logined users
 
+Logined users can modified they are maintaining packages.
+
 * including anonymous user's permissions
-* publish and unpublish their own private packages
-* add author to maintaining packages
-* rm author from maintaining packages
-* add tag to maintaining packages
-* rm tag from maintaining packages
+* publish / unpublish
+* add / rm author
+* add / rm tag
 
 ### Scope mode
 
