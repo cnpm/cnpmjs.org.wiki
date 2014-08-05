@@ -1,5 +1,6 @@
-[How to deploy cnpmjs.org](https://github.com/fengmk2/cnpmjs.org/wiki/Deploy)  
-[NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
+* [How to deploy cnpmjs.org](https://github.com/cnpm/cnpmjs.org/wiki/Deploy)  
+* [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
+* [NPM Registry API](https://github.com/cnpm/cnpmjs.org/blob/master/docs/registry-api.md)
 
 ## Who's using cnpm
 
