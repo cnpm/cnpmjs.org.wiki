@@ -27,9 +27,16 @@
   * `url`: accept a `key` and respond download url.
   * `remove`: remove file by key
 
-2. Can **not** download by http request. like [tfs-cnpm](https://github.com/cnpm/tfs-cnpm/blob/master/lib/tfs.js) , [sfs-client](https://github.com/cnpm/sfs-client/blob/master/lib/client.js) or [oss-cnpm](https://github.com/cnpm/oss-cnpm/blob/master/index.js).
+2. Can **not** download by http request. like [sfs-client](https://github.com/cnpm/sfs-client/blob/master/lib/client.js) or [oss-cnpm](https://github.com/cnpm/oss-cnpm/blob/master/index.js).
 
   * `uploadBuffer`: upload the file, and must callback `{key: 'xxx'}`, so cnpmjs.org can record the key, and use this key to download or remove.
   * `download`: need provide download api to download the file by key.
   * `remove`: remove file by key
 
+## Present Storage wrappers
+
+- [fs](https://github.com/cnpm/fs-cnpm): A filesystem storage wrapper
+- [sfs](https://github.com/cnpm/sfs-client): A wrapper for a simple distribute file storage system [sfs](https://github.com/cnpm/sfs)
+- [qn](https://github.com/cnpm/qn-cnpm): [qiniu](http://www.qiniu.com/) cloud storage service wrapper
+- [oss](https://github.com/cnpm/oss-cnpm): [ali oss](http://www.aliyun.com/product/oss/) storage service wrapper
+- [upyun](https://github.com/cnpm/upyun-cnpm): [upyun](https://www.upyun.com/index.html) cloud storage service wrapper
