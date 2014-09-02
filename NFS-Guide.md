@@ -22,7 +22,7 @@
 - **url(key)**[optional]
   - key: file identifie
  
-`uploadBuffer`, `download` and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
+`upload`, `uploadBuffer`, `download` and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
 
 ## Support Storage Types
 
