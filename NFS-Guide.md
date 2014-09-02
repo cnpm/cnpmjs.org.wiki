@@ -2,6 +2,11 @@
 
 ## Protocols
 
+- **function *upload(filepath, options)**
+  - filepath: upload file path
+  - options
+      - key: identifie of this file
+      - size: file size
 - **function *uploadBuffer(fileBuffer, options)**
   - fileBuffer: upload file content buffer
   - options
