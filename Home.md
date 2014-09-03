@@ -11,3 +11,7 @@
 
 
 **If you are using cnpm, please add into this list.**
+
+## News
+
+* [CNPM搭建私有的NPM服务](http://blog.fens.me/nodejs-cnpm-npm/)
