@@ -23,7 +23,7 @@ mysql> source docs/db.sql
 
 ### Edit Your Own Config File
 
-```
+```bash
 $ vim config/config.js
 ```
 
@@ -52,14 +52,13 @@ $ vim config/config.js
 ### Install Dependencies
 
 ```bash
-make install
+$ make install
 ```
 
 ### Run
 
 ```bash
-npm run start
-
+$ npm run start
 ```
 
 ### Check
