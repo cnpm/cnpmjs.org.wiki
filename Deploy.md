@@ -1,7 +1,6 @@
 ## Dependencies
 * Node
 * Mysql
-* Redis
 * qiniu CDN (or other CDN)
 
 ## Deploy With NPM Module [recommend]
@@ -41,10 +40,6 @@ $ vim config/config.js
       }
     ],
     mysqlDatabase: 'cnpmjstest',
-    redis: {
-      host: 'localhost',
-      port: 6379,
-    },
     nfs: null, //use your own CND here
     enablePrivate: true, // enable private mode, only admin can publish, other use just can sync package from source npm
     admins: {
@@ -84,12 +79,12 @@ See an example with tfs: [tfs-cnpm](https://github.com/cnpm/tfs-cnpm)
 Use `tfs-cnpm`:
 * First install tfs-cnpm
 
-```
+```bash
 $ cd $HOME/cnpmjs.org
 $ cnpm install tfs-cnpm
 ```
 * Then edit the `config/config.js`, add `nfs` options:
 
-```
+```js
 nfs: require('tfs-cnpm').create()
 ```
