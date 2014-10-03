@@ -74,17 +74,20 @@ open http://localhost:7002
 
 ## Replace qiniu CDN with Your Own CDN System  
 
-See an example with tfs: [tfs-cnpm](https://github.com/cnpm/tfs-cnpm)
+See an example with oss: [oss-cnpm]
 
-Use `tfs-cnpm`:
-* First install tfs-cnpm
+Use `oss-cnpm`:
+
+* First install [oss-cnpm]
 
 ```bash
 $ cd $HOME/cnpmjs.org
-$ cnpm install tfs-cnpm
+$ cnpm install oss-cnpm
 ```
 * Then edit the `config/config.js`, add `nfs` options:
 
 ```js
-nfs: require('tfs-cnpm').create()
+nfs: require('oss-cnpm').create()
 ```
+
+[oss-cnpm]: https://github.com/cnpm/oss-cnpm
