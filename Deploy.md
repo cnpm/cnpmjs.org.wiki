@@ -41,7 +41,7 @@ $ vim config/config.js
       }
     ],
     mysqlDatabase: 'cnpmjstest',
-    nfs: null, //use your own CND here
+    nfs: null, //use your own CDN here
     enablePrivate: true, // enable private mode, only admin can publish, other use just can sync package from source npm
     admins: {
       admin: 'admin@cnpmjs.org',
