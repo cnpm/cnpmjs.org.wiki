@@ -1,7 +1,7 @@
 ## Dependencies
 * Node >= 0.11.12, use `--harmony`
 * MySQL >= 0.5.0, include `mysqld` and `mysql` cli
-* Simple Store Service, like qiniu, aliyun-oss, tfs, upyun
+* Simple File Store Service, like qiniu, aliyun-oss, tfs, upyun
 
 ## Deploy With NPM Module [recommend]
 
