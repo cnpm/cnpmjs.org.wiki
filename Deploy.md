@@ -1,9 +1,10 @@
 ## Dependencies
-* Node
-* Mysql
-* qiniu CDN (or other CDN)
+* Node >= 0.11.12, use `--harmony`
+* MySQL >= 0.5.0, include `mysqld` and `mysql` cli
+* Simple Store Service, like qiniu, aliyun-oss, tfs, upyun
 
 ## Deploy With NPM Module [recommend]
+
 * First you need create your own mysql database and tables. [Get all the sqls here](https://github.com/cnpm/cnpmjs.org/blob/master/docs/db.sql).  
 * Then you can see a complete example here [custom-cnpm-example](https://github.com/cnpm/custom-cnpm-example).
 
