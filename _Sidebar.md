@@ -11,3 +11,4 @@
 * [cnpmjs.org](http://cnpmjs.org)
 * [China npm mirror](https://npm.taobao.org)
 * [Report a bug](https://github.com/cnpm/cnpmjs.org/issues)
+* [[Migrating from 1.x to 2.x]]
