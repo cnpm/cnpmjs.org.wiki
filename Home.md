@@ -2,6 +2,7 @@
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
 * [NPM Registry API](https://github.com/cnpm/cnpmjs.org/blob/master/docs/registry-api.md)
 * [[New features in 2.x]]
+* [[Migrating from 1.x to 2.x]]
 
 ## Who's using cnpm
 
