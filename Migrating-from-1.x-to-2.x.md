@@ -75,4 +75,8 @@ We will do forward compat, and auto change old style config.js to:
   },
 ```
 
+## remove `adaptScope`
+
+`adaptScope: true | false` feature was removed.
+
 [Sequelize]: http://sequelizejs.com/
