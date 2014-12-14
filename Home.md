@@ -12,6 +12,7 @@
 * [alibaba(阿里巴巴)](https://github.com/alibaba) for private npm
 * [ctrip(携程)](http://ctrip.com/) for private npm
 * [mogujie(蘑菇街)](http://mogujie.com/) for private npm
+* [CreditCloud(云信)](https://github.com/CreditCloud) for private npm
 
 ### npm mirror
 
