@@ -5,7 +5,8 @@
 There only one table data struct change, `download_total`'s `date` change `varchar(10)` to `datetime`:
 
 ```sql
-ALTER TABLE  `download_total` CHANGE `date` `date` datetime NOT NULL COMMENT 'YYYY-MM-DD format';
+ALTER TABLE  `download_total` CHANGE `date` `date` datetime \
+  NOT NULL COMMENT 'YYYY-MM-DD format';
 ```
 # `config.js` changes in 2.x
 
