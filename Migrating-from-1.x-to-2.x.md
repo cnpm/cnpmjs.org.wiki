@@ -4,6 +4,8 @@
 
 ### Create `downloads` table SQL
 
+You should create `downloads` table first:
+
 ```sql
 CREATE TABLE IF NOT EXISTS `downloads` (
   `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT COMMENT 'primary key',
@@ -50,7 +52,7 @@ CREATE TABLE IF NOT EXISTS `downloads` (
 
 ### Sync `download_total` to `downloads`
 
-Use [sync_download_total.js](../tools/sync_download_total.js):
+Then use [sync_download_total.js](../tools/sync_download_total.js) scrpt to sync datas from `download_total`:
 
 ```bash
 $ node --harmony tools/sync_download_total.js
