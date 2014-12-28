@@ -52,7 +52,7 @@ CREATE TABLE IF NOT EXISTS `downloads` (
 
 ### Sync `download_total` to `downloads`
 
-Then use [sync_download_total.js](../tools/sync_download_total.js) scrpt to sync datas from `download_total`:
+Then use [sync_download_total.js](https://github.com/cnpm/cnpmjs.org/blob/master/tools/sync_download_total.js) scrpt to sync datas from `download_total`:
 
 ```bash
 $ node --harmony tools/sync_download_total.js
