@@ -19,7 +19,7 @@
   - savePath: download path
   - options
     - timeout
-- **url(key)**[optional]
+- **function url(key)**[optional]
   - key: file identifie
  
 `upload`, `uploadBuffer`, `download` and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
