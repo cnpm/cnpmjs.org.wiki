@@ -1,0 +1,68 @@
+- Install `cnpmjs.org` and `cnpm` from npm
+
+```bash
+$ npm install cnpmjs.org cnpm -g
+```
+
+- Start `cnpmjs.org` server with configs
+  - admins: `fengmk2,dead-horse`
+  - scopes: `my-company-name,other-name`
+  - default ports: 7001-registry, 7002-web
+
+```bash
+$ nohup cnpmjs.org start --admins='fengmk2,dead-horse' --scopes='@my-company-name,@other-name' &
+```
+
+- Change `cnpm` default registry to your private registry
+
+```bash
+$ cnpm set registry http://localhost:7001
+```
+
+- Use `cnpm` to login yourself on your private registry
+
+```bash
+$ cnpm login
+Username: fengmk2
+Password: ***
+Email: (this IS public) m@fengmk2.com
+```
+
+- Publish your private package now!
+
+```bash
+$ cd /tmp
+$ mkdir helloworld && cd helloworld
+$ cnpm init
+name: (helloworld) @my-company-name/helloworld
+version: (1.0.0)
+
+{
+  "name": "@my-compny-name/helloworld",
+  "version": "1.0.0",
+  "description": "my first scoped package",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
+
+$ cnpm publish
++ @my-company-name/helloworld@1.0.0
+```
+
+- View your private package
+
+You can visit with bowsers
+
+```bash
+$ open http://localhost:7002/@my-company-name/helloworld
+```
+
+Or use cnpm info
+
+```bash
+$ cnpm info
+```
