@@ -4,6 +4,12 @@
 $ npm install cnpmjs.org cnpm -g
 ```
 
+If you're in China, maybe you should use China mirror
+
+```bash
+$ npm install cnpmjs.org cnpm -g --registry=http://registry.npm.taobao.org
+```
+
 - Start `cnpmjs.org` server with configs
   - admins: `fengmk2,dead-horse`
   - scopes: `my-company-name,other-name`
