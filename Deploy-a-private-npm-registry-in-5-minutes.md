@@ -40,6 +40,8 @@ Email: (this IS public) m@fengmk2.com
 
 ### Publish your private package now!
 
+Private package should be a [scoped package](https://github.com/npm/npm/issues/5239)
+
 ```bash
 $ cd /tmp
 $ mkdir helloworld && cd helloworld
