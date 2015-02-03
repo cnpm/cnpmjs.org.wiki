@@ -1,13 +1,13 @@
 - Install `cnpmjs.org` and `cnpm` from npm
 
 ```bash
-$ npm install cnpmjs.org cnpm -g
+$ npm install -g cnpmjs.org cnpm
 ```
 
 If you're in China, maybe you should use China mirror
 
 ```bash
-$ npm install cnpmjs.org cnpm -g --registry=http://registry.npm.taobao.org
+$ npm install -g --registry=http://registry.npm.taobao.org cnpmjs.org cnpm
 ```
 
 - Start `cnpmjs.org` server with configs
