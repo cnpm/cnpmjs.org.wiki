@@ -78,3 +78,11 @@ Or use `cnpm info`
 ```bash
 $ cnpm info
 ```
+
+### All public packages available directly
+
+You can install all public packages from npmjs.org
+
+```bash
+$ cnpm install mocha
+```
