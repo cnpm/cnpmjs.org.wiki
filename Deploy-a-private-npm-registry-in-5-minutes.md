@@ -50,7 +50,7 @@ name: (helloworld) @my-company-name/helloworld
 version: (1.0.0)
 
 {
-  "name": "@my-compny-name/helloworld",
+  "name": "@my-company-name/helloworld",
   "version": "1.0.0",
   "description": "my first scoped package",
   "main": "index.js",
