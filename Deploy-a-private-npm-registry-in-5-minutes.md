@@ -20,7 +20,8 @@ $ npm install -g --build-from-source \
 - default ports: 7001-registry, 7002-web
 
 ```bash
-$ nohup cnpmjs.org start --admins='myname,othername' --scopes='@my-company-name,@other-name' &
+$ nohup cnpmjs.org start --admins='myname,othername' \
+  --scopes='@my-company-name,@other-name' &
 ```
 
 ### Change `cnpm` default registry to your private registry
