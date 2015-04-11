@@ -2,27 +2,31 @@
 
 ## Protocols
 
-- **function *upload(filepath, options)**
+- **function* upload(filepath, options)**
   - filepath: upload file path
   - options
       - key: identifie of this file
       - size: file size
-- **function *uploadBuffer(fileBuffer, options)**
+- **function* uploadBuffer(fileBuffer, options)**
   - fileBuffer: upload file content buffer
   - options
       - key: identifie of this file
       - size: file size
-- **function *remove(key)**
+- **function* remove(key)**
   - key: file identifie
-- **function *download(key, savePath, options)**[optional]
+- **function* download(key, savePath, options)**[optional]
   - key: file identifie
   - savePath: download path
+  - options
+    - timeout
+- **function* createStream(key, options)**[optional]
+  - key: file identifie
   - options
     - timeout
 - **function url(key)**[optional]
   - key: file identifie
  
-`upload`, `uploadBuffer`, `download` and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
+`upload`, `uploadBuffer`, `download`, `createStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
 
 ## Support Storage Types
 
