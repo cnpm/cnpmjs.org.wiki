@@ -19,14 +19,14 @@
   - savePath: download path
   - options
     - timeout
-- **function* createStream(key, options)**[optional]
+- **function* createDownloadStream(key, options)**[optional]
   - key: file identifie
   - options
     - timeout
 - **function url(key)**[optional]
   - key: file identifie
  
-`upload`, `uploadBuffer`, `download`, `createStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
+`upload`, `uploadBuffer`, `download`, `createDownloadStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
 
 ## Support Storage Types
 
