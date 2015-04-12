@@ -19,7 +19,7 @@
   - savePath: download path
   - options
     - timeout
-- **function* downloadStream(key, options)**[optional]
+- **function* createDownloadStream(key, options)**[optional]
   - key: file identifie
   - options
     - timeout
