@@ -41,7 +41,7 @@
 
   * `uploadBuffer`: upload the file, and must callback `{key: 'xxx'}`, so cnpmjs.org can record the key, and use this key to download or remove.
   * `download`: need provide download api to download the file by key.
-  * `downloadStream`: streaming download file by key
+  * `createDownloadStream`: streaming download file by key
   * `remove`: remove file by key
 
 ## Present Storage wrappers
