@@ -16,6 +16,7 @@
 * [mogujie(蘑菇街)](http://mogujie.com/) for private npm
 * [CreditCloud(云信)](https://github.com/CreditCloud) for private npm
 * [Lufax(陆金所)](https://lufax.com) for private npm
+* [weixin(微信)](http://weixin.qq.com/) for private npm
 
 ### npm mirror
 
