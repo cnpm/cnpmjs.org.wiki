@@ -24,7 +24,7 @@
   - options
     - timeout
   - return `{ReadStream}`
-- **function url(key)**[optional]
+- **function[*] url(key)**[optional] `url` method maybe `generator`
   - key: file identifie
  
 `upload`, `uploadBuffer`, `download`, `createDownloadStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
