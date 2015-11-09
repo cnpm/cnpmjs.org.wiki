@@ -18,6 +18,7 @@
 * [Lufax(陆金所)](https://lufax.com) for private npm
 * [weixin(微信)](http://weixin.qq.com/) for private npm
 * [Eleme(饿了么)](http://ele.me/) for private npm
+* [tencent(腾讯)](http://www.qq.com/) for private npm
 
 ### npm mirror
 
