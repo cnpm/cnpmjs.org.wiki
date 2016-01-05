@@ -17,7 +17,8 @@
 * [CreditCloud(云信)](https://github.com/CreditCloud) for private npm
 * [Lufax(陆金所)](https://lufax.com) for private npm
 * [Eleme(饿了么)](http://ele.me/) for private npm
-* [tencent(腾讯)](http://www.qq.com/) for private npm
+* [tencent(腾讯)](http://www.qq.com/) for private nam
+* [UPYUN(又拍云)](https://www.upyun.com) for private npm
 
 ### npm mirror
 
