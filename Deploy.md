@@ -1,5 +1,5 @@
 ## Dependencies
-* Node >= 0.11.12, use `--harmony`
+* Node >= 4.2
 * MySQL >= 0.5.0, include `mysqld` and `mysql` cli
 * Simple File Store Service, like qiniu, aliyun-oss, tfs, upyun
 
