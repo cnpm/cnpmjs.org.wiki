@@ -1,3 +1,8 @@
+### Requires
+
+- Node.js >= 4.2.3
+- Linux or OSX
+
 ### Install `cnpmjs.org` and `cnpm` from npm
 
 ```bash
