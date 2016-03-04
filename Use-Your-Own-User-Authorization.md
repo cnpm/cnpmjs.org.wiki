@@ -82,5 +82,5 @@ Your own `UserService` must impl `Default UserService API`:
 Then put it to config overwrite the `DefaultUserService`:
 
 ```js
-config.userService = yourUserService;
+config.userService = new YourUserService();
 ```
