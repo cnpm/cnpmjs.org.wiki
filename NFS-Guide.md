@@ -7,11 +7,13 @@
   - options
       - key: identifie of this file
       - size: file size
+      - headers: custom http headers on nfs store
 - **function* uploadBuffer(fileBuffer, options)**
   - fileBuffer: upload file content buffer
   - options
       - key: identifie of this file
       - size: file size
+      - headers: custom http headers on nfs store
 - **function* remove(key)**
   - key: file identifie
 - **function* download(key, savePath, options)**[optional]
