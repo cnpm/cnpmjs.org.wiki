@@ -24,7 +24,7 @@
 
 * [China NPM Mirror](https://npm.taobao.org/)
 * [中国地质大学开源镜像](http://mirrors.cug.edu.cn/) 主要面向教育网的 npm 镜像 [enpm](http://enpmjs.org/)，支持 ipv6 
-* [重邮红岩NPM镜像](https://npm.mirror.cqupt.edu.cn/)，部署于 中国教育和科研计算机网 (CERNET) 重庆 - 重庆邮电大学节点，维护者 [@wssgcg1213](https://github.com/wssgcg1213)
+* [重庆邮电大学-红岩NPM镜像](https://npm.mirror.cqupt.edu.cn/)，部署于 中国教育和科研计算机网 (CERNET) 重庆 - 重庆邮电大学节点，维护者 [@wssgcg1213](https://github.com/wssgcg1213)
 
 **If you are using cnpm, please add into this list.**
 
