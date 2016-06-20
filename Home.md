@@ -19,6 +19,7 @@
 * [Eleme(饿了么)](http://ele.me/) for private npm
 * [tencent(腾讯)](http://www.qq.com/) for private npm
 * [UPYUN(又拍云)](https://www.upyun.com) for private npm
+* [Souche(大搜车)](http://souche.com/) for private npm
 
 ### npm mirror
 
