@@ -20,6 +20,7 @@
 * [tencent(腾讯)](http://www.qq.com/) for private npm
 * [UPYUN(又拍云)](https://www.upyun.com) for private npm
 * [Souche(大搜车)](http://d.souche.com/) for private npm
+* [Tianche(车来客)](http://d.chelaike.com/) for private npm
 
 ### npm mirror
 
