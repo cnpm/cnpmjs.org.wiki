@@ -33,3 +33,6 @@
 ## News
 
 * [CNPM搭建私有的NPM服务](http://blog.fens.me/nodejs-cnpm-npm/)
+
+## Error information 
+* [error](error)
