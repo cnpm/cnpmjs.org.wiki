@@ -32,16 +32,14 @@ $ vim config/config.js
  module.exports = {
     debug: false,
     enableCluster: true, // enable cluster mode
-    mysqlServers: [
-      {
+    enablePrivate: true, // enable private mode, only admin can publish, other use just can sync package from source npm
+    database: {
+		db: 'cnpmjstest',
         host: 'localhost',
         port: 3306,
-        user: 'cnpmjs',
-        password: 'cnpmjs123',
-      }
-    ],
-    mysqlDatabase: 'cnpmjstest',
-    enablePrivate: true, // enable private mode, only admin can publish, other use just can sync package from source npm
+        username: 'cnpmjs',
+        password: 'cnpmjs123'  
+    },
     admins: {
       admin: 'admin@cnpmjs.org',
     },
