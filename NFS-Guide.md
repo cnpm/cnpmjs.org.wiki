@@ -51,3 +51,4 @@
 - [qn](https://github.com/cnpm/qn-cnpm): [qiniu](http://www.qiniu.com/) cloud storage service wrapper
 - [oss](https://github.com/cnpm/oss-cnpm): [ali oss](http://www.aliyun.com/product/oss/) storage service wrapper
 - [upyun](https://github.com/cnpm/upyun-cnpm): [upyun](https://www.upyun.com/index.html) cloud storage service wrapper
+- [cos](https://github.com/cnpm/cos-cnpm): [cos](https://cloud.tencent.com/product/cos) Qcloud Cloud Object Storage
