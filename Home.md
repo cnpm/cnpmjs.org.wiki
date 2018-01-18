@@ -22,6 +22,7 @@
 * [Souche(大搜车)](http://d.souche.com/) for private npm
 * [Tianche(车来客)](http://d.chelaike.com/) for private npm
 * [Shimo Docs(石墨文档)](https://shimo.im/) for private npm
+* [LiePin(猎聘网)](https://liepin.com/) for private npm
 
 ### npm mirror
 
