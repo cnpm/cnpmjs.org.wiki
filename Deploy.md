@@ -17,6 +17,8 @@ $ git clone git://github.com/cnpm/cnpmjs.org.git $HOME/cnpmjs.org
 $ cd $HOME/cnpmjs.org
 
 # create mysql tables
+$mysql
+mysql> create database cnpmjs
 $ mysql -u yourname -p
 mysql> use cnpmjs;
 mysql> source docs/db.sql
@@ -36,7 +38,7 @@ $ vim config/config.js
     database: {
 		db: 'cnpmjstest',
         host: 'localhost',
-        port: 3306,
+        port: 3306,unknown database cnpmjs
         username: 'cnpmjs',
         password: 'cnpmjs123'  
     },
