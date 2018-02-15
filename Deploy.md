@@ -17,9 +17,8 @@ $ git clone git://github.com/cnpm/cnpmjs.org.git $HOME/cnpmjs.org
 $ cd $HOME/cnpmjs.org
 
 # create mysql tables
-$mysql
-mysql> create database cnpmjs
 $ mysql -u yourname -p
+mysql> create database cnpmjs
 mysql> use cnpmjs;
 mysql> source docs/db.sql
 ```
@@ -27,6 +26,7 @@ mysql> source docs/db.sql
 ### Edit Your Own Config File
 
 ```bash
+Replace qiniu CDN with Your Own CDN System
 $ vim config/config.js
 ```
 
