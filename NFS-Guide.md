@@ -2,29 +2,29 @@
 
 ## Protocols
 
-- **function* upload(filepath, options)**
+- **function\* upload(filepath, options)**
   - filepath: upload file path
   - options
       - key: identifie of this file
       - size: file size
-- **function* uploadBuffer(fileBuffer, options)**
+- **function\* uploadBuffer(fileBuffer, options)**
   - fileBuffer: upload file content buffer
   - options
       - key: identifie of this file
       - size: file size
-- **function* remove(key)**
+- **function\* remove(key)**
   - key: file identifie
-- **function* download(key, savePath, options)**[optional]
+- **function\* download(key, savePath, options)**[optional]
   - key: file identifie
   - savePath: download path
   - options
     - timeout
-- **function* createDownloadStream(key, options)**[optional]
+- **function\* createDownloadStream(key, options)**[optional]
   - key: file identifie
   - options
     - timeout
   - return `{ReadStream}`
-- **function[*] url(key)**[optional] `url` method maybe `generator`
+- **function[\*] url(key)**[optional] `url` method maybe `generator`
   - key: file identifie
  
 `upload`, `uploadBuffer`, `download`, `createDownloadStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
