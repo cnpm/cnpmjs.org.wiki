@@ -86,7 +86,14 @@ $ cnpm install oss-cnpm
 * Then edit the `config/config.js`, add `nfs` options:
 
 ```js
-nfs: require('oss-cnpm').create()
+nfs: require('oss-cnpm').create({
+    accessKeyId: 'YOUR_OSS_AccessKeyID',
+    accessKeySecret: 'YOUR_OSS_AccessKeySecret：',
+    // change to your endpoint
+    endpoint: 'YOUR_OSS_Endpoint',
+    bucket: 'YOUR_OSS_Bucket',
+    mode: 'private',
+  }),
 ```
 
 [oss-cnpm]: https://github.com/cnpm/oss-cnpm
