@@ -83,7 +83,7 @@ Use `oss-cnpm`:
 $ cd $HOME/cnpmjs.org
 $ cnpm install oss-cnpm
 ```
-* Then edit the `config/config.js`, add `nfs` options:
+* Then edit the `config/index.js`, add `nfs` options:
 
 ```js
 nfs: require('oss-cnpm').create({
