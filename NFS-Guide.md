@@ -26,7 +26,7 @@
   - options
     - timeout
   - return `{ReadStream}`
-- **async function url(key)**[optional] `url` method maybe `generator`
+- **async function url(key)**[optional] `url` method should be `async function` too.
   - key: file identifie
  
 All function are `async` function.
