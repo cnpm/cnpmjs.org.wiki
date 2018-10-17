@@ -2,32 +2,34 @@
 
 ## Protocols
 
-- **function\* upload(filepath, options)**
+- **async function upload(filepath, options)**
   - filepath: upload file path
   - options
       - key: identifie of this file
       - size: file size
-- **function\* uploadBuffer(fileBuffer, options)**
+- **async function uploadBuffer(fileBuffer, options)**
   - fileBuffer: upload file content buffer
   - options
       - key: identifie of this file
-      - size: file size
-- **function\* remove(key)**
+      - size: fileBuffer size
+      - shasum: fileBuffer sha1
+      - shasum256: fileBuffer sha256
+- **async function remove(key)**
   - key: file identifie
-- **function\* download(key, savePath, options)**[optional]
+- **async function download(key, savePath, options)**[optional]
   - key: file identifie
   - savePath: download path
   - options
     - timeout
-- **function\* createDownloadStream(key, options)**[optional]
+- **async function createDownloadStream(key, options)**[optional]
   - key: file identifie
   - options
     - timeout
   - return `{ReadStream}`
-- **function[\*] url(key)**[optional] `url` method maybe `generator`
+- **async function url(key)**[optional] `url` method maybe `generator`
   - key: file identifie
  
-`upload`, `uploadBuffer`, `download`, `createDownloadStream`, and `remove` need be [yieldables](https://github.com/visionmedia/co#yieldables).
+All function are `async` function.
 
 ## Support Storage Types
 
