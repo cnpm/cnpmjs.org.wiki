@@ -11,7 +11,7 @@
 
 **Usage: NPM mirror**
 
-- `cnofig.enablePrivate = true`
+- `config.enablePrivate = true`
 - Everyone can install from this registry
 - Only admins can publish to this registry
 
