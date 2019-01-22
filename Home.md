@@ -24,6 +24,7 @@
 * [Shimo Docs(石墨文档)](https://shimo.im/) for private npm
 * [LiePin(猎聘网)](https://liepin.com/) for private npm
 * [easyops(优维)](https://www.easyops.cn) for private npm
+* [autohome(汽车之家)](https://www.autohome.com.cn) for private npm
 
 ### npm mirror
 
