@@ -54,3 +54,4 @@ All function are `async` function.
 - [oss](https://github.com/cnpm/oss-cnpm): [ali oss](http://www.aliyun.com/product/oss/) storage service wrapper
 - [upyun](https://github.com/cnpm/upyun-cnpm): [upyun](https://www.upyun.com/index.html) cloud storage service wrapper
 - [cos](https://github.com/cnpm/cos-cnpm): [cos](https://cloud.tencent.com/product/cos) Qcloud Cloud Object Storage
+- [s3-cnpm](https://github.com/QubitProducts/s3-cnpm): [s3-cnpm](https://github.com/QubitProducts/s3-cnpm) Amazon S3 storage wrapper
