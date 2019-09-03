@@ -3,7 +3,7 @@
 * MySQL >= 5.7.0, include `mysqld` and `mysql` cli
 * Simple File Store Service, like [Amazon S3](https://aws.amazon.com/s3/), qiniu, aliyun-oss, tfs, upyun
 
-## Deploy From Source Code [recommend]
+## Deploy from source code 
 ### Get the Code
 
 ```bash
@@ -18,7 +18,7 @@ mysql> use cnpmjs;
 mysql> source docs/db.sql
 ```
 
-### Edit Your Own Config File
+### Edit config file
 
 replace local file system with your preferred storage service. see https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide
 
@@ -47,7 +47,7 @@ config database and admin's username
   };  
 ```
 
-### Install Dependencies
+### Install dependencies
 
 ```bash
 $  npm install --build-from-source --registry=https://registry.npm.taobao.org --disturl=https://npm.taobao.org/mirrors/node
