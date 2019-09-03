@@ -1,12 +1,7 @@
 ## Dependencies
 * Node >= 6.11.3
-* MySQL >= 0.5.0, include `mysqld` and `mysql` cli
-* Simple File Store Service, like qiniu, aliyun-oss, tfs, upyun
-
-## Deploy With NPM Module [not recommend]
-
-* First you need create your own mysql database and tables. [Get all the sqls here](https://github.com/cnpm/cnpmjs.org/blob/master/docs/db.sql).  
-* Then you can see a complete example here [custom-cnpm-example](https://github.com/cnpm/custom-cnpm-example).
+* MySQL >= 5.7.0, include `mysqld` and `mysql` cli
+* Simple File Store Service, like [Amazon S3](https://aws.amazon.com/s3/), qiniu, aliyun-oss, tfs, upyun
 
 ## Deploy From Source Code [recommend]
 ### Get the Code
@@ -25,18 +20,21 @@ mysql> source docs/db.sql
 
 ### Edit Your Own Config File
 
+replace local file system with your preferred storage service. see https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide
+
 ```bash
-Replace qiniu CDN with Your Own CDN System
 $ vim config/config.js
 ```
+
+config database and admin's username
 
 ```js
  module.exports = {
     debug: false,
     enableCluster: true, // enable cluster mode
-    enablePrivate: true, // enable private mode, only admin can publish, other use just can sync package from source npm
+    enablePrivate: true, // enable private mode, only admin can publish, other user just can sync package from source npm
     database: {
-		db: 'cnpmjstest',
+	db: 'cnpmjstest',
         host: 'localhost',
         port: 3306,unknown database cnpmjs
         username: 'cnpmjs',
@@ -70,29 +68,3 @@ open http://localhost:7001
 # web
 open http://localhost:7002
 ```
-
-## Replace qiniu CDN with Your Own CDN System  
-
-See an example with oss: [oss-cnpm]
-
-Use `oss-cnpm`:
-
-* First install [oss-cnpm]
-
-```bash
-$ cd $HOME/cnpmjs.org
-$ cnpm install oss-cnpm
-```
-* Then edit the `config/index.js`, add `nfs` options:
-
-```js
-nfs: require('oss-cnpm').create({
-    accessKeyId: 'YOUR_OSS_AccessKeyID',
-    accessKeySecret: 'YOUR_OSS_AccessKeySecret：',
-    endpoint: 'YOUR_OSS_Endpoint',
-    bucket: 'YOUR_OSS_Bucket',
-    mode: 'private',
-  }),
-```
-
-[oss-cnpm]: https://github.com/cnpm/oss-cnpm
