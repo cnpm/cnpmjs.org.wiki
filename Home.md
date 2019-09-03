@@ -1,8 +1,6 @@
 * [deploy](https://github.com/cnpm/cnpmjs.org/wiki/Deploy)  
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
 * [npm Registry API](https://github.com/cnpm/cnpmjs.org/blob/master/docs/registry-api.md)
-* [[Migrating from 1.x to 2.x]]
-* [[Migrating from 2.x to 3.x]]
 * [[Sync packages through http_proxy]]
 
 ## Who's using cnpm
