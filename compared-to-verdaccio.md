@@ -8,7 +8,7 @@
 
 ## cons: 
 
-* [verdaccio](https://verdaccio.org) has more wide English community and articles. And it's docs is better structured.
+* [Verdaccio](https://verdaccio.org) has more wide English community and articles. And it's docs is better structured.
 
 
 
