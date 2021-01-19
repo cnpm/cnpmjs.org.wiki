@@ -1,7 +1,7 @@
 * [deploy](https://github.com/cnpm/cnpmjs.org/wiki/Deploy)  
 * [compared to verdaccio](https://github.com/cnpm/cnpmjs.org/wiki/compared-to-verdaccio)
 * [NFS Guide](https://github.com/cnpm/cnpmjs.org/wiki/NFS-Guide)
-- [Cache Guide](https://github.com/cnpm/cnpmjs.org/wiki/Cache-Guide)
+* [Cache Guide](https://github.com/cnpm/cnpmjs.org/wiki/Cache-Guide)
 * [npm Registry API](https://github.com/cnpm/cnpmjs.org/blob/master/docs/registry-api.md)
 * [[Sync packages through http_proxy]]
 
