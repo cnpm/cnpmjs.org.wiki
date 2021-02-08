@@ -1,1 +1,1 @@
-Copyright @ 2013 - 2022 cnpmjs.org
+Copyright @ 2013 - present cnpmjs.org
