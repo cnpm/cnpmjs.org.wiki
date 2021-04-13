@@ -26,6 +26,7 @@
 * [autohome(汽车之家)](https://www.autohome.com.cn) for private npm
 * [vipkid(vipkid)](https://www.vipkidteachers.com/) for private npm
 * [hiinc(hi Inc.)](https://www.hi.com/) for private npm
+* [MGTV(芒果TV)](https://www.mgtv.com) for private npm
 
 ### npm mirror
 
