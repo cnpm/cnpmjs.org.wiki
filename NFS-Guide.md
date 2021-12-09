@@ -28,6 +28,10 @@
   - return `{ReadStream}`
 - **async function url(key)**[optional] `url` method should be `async function` too.
   - key: file identifie
+- **async function readBytes(key, options)**[optional]
+  - key: file identifie
+  - options
+    - timeout
  
 All function are `async` function.
 
