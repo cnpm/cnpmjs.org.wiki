@@ -32,6 +32,10 @@
   - key: file identifie
   - options
     - timeout
+- **async function appendBuffer(fileBuffer, options)**[optional]
+  - fileBuffer: upload file content buffer
+  - options
+      - key: identifie of this file
  
 All function are `async` function.
 
