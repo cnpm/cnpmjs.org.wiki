@@ -63,3 +63,4 @@ All function are `async` function.
 - [upyun](https://github.com/cnpm/upyun-cnpm): [upyun](https://www.upyun.com/index.html) cloud storage service wrapper
 - [cos](https://github.com/cnpm/cos-cnpm): [cos](https://cloud.tencent.com/product/cos) Qcloud Cloud Object Storage
 - [s3-cnpm](https://github.com/QubitProducts/s3-cnpm): [s3-cnpm](https://github.com/QubitProducts/s3-cnpm) Amazon S3 storage wrapper
+- [s3-cnpmcore](https://github.com/hezhengxu2018/s3-cnpmcore): Amazon S3 storage wrapper for cnpmcore, see https://github.com/cnpm/cnpmcore/issues/353
